@@ -1,3 +1,25 @@
+# [CP] Placeable Wood Barrels
+
+Makes the decorative wood barrels from around town craftable and placeable anywhere.
+
+## Includes
+* A vanilla version
+* DaisyNiko’s Earthy Recolour version
+
+## Features
+* Craftable through the crafting menu
+* Decorative only (no storage function)
+
+## Installation
+1. Install SMAPI
+1. Download this mod
+1. Unzip the mod folder into your Stardew Valley/Mods folder
+1. Run the game using SMAPI
+
+## Recommended Mods
+* [DaisyNiko's Earthy Recolour](https://www.nexusmods.com/stardewvalley/mods/5255)
+* [DaisyNiko's Earthy Interiors](https://www.nexusmods.com/stardewvalley/mods/14790)
+
 # Custom Winter Star Gifts
 
 Allows players to customize the gifts they receive at the Feast of the Winter Star, based on their friendship level with the gift-giving NPC.
