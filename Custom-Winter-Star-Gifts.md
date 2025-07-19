@@ -32,7 +32,7 @@ There are three ways to access the mod's configuration:
 
    Open the SMAPI console (usually by pressing the `~` or `F1` key). Type `configure_gifts` and press `Enter` to open the visual configuration menu.
 
-## Visual Gift Configuration Menu
+### Visual Gift Configuration Menu
 
 - `Left-click` on an item sprite to add it to or remove it from your selected gift list.
 - `Right-click` on an item sprite to open a small popup where you can choose a specific quantity (e.g., 1, 5, 10, 99).
@@ -42,7 +42,7 @@ There are three ways to access the mod's configuration:
 - You can press `Enter` to save your configuration and close the menu.
 - You can press `Esc` to close the menu without saving changes.
 
-## Generic Mod Config Menu
+### Generic Mod Config Menu (GMCM)
 
 For users who prefer direct input or already know item IDs, you can manually enter comma-separated item IDs in the GMCM.
 
@@ -50,7 +50,7 @@ Format: ID (for quantity 1) or ID:quantity (e.g., `472:10` for 10 Parsnip Seeds)
 
 Example Items: Prismatic Shard (74), Diamond (72), Cheese (424), Truffle Oil (432), Ancient Fruit (454), Starfruit (268).
 
-## Console Commands
+### Console Commands
 
 | Commands           | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
