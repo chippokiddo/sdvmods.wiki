@@ -52,8 +52,8 @@ Example Items: Prismatic Shard (74), Diamond (72), Cheese (424), Truffle Oil (43
 
 ### Console Commands
 
-| Commands           | Description                                                  |
-| ------------------ | ------------------------------------------------------------ |
-| `configure_gifts`  | Opens the visual gift configuration menu.                    |
-| `reset_gifts`      | Resets all liked and loved gift configurations to their default values. |
-| `test_winter_star` | Immediately distributes Winter Star gifts based on your current configuration (for testing purposes). |
+| Commands               | Description                                                  |
+| ---------------------- | ------------------------------------------------------------ |
+| `configure_gifts`      | Opens the visual gift configuration menu.                    |
+| `default_winter_gifts` | Resets all liked and loved gift configurations to their default values. |
+| `test_winter_star`     | Immediately distributes Winter Star gifts based on your current configuration (for testing purposes). |
