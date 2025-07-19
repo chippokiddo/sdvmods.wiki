@@ -1,5 +1,3 @@
-# Custom Winter Star Gifts
-
 Allows players to customize the gifts they receive at the Feast of the Winter Star, based on their friendship level with the gift-giving NPC.
 
 ## Features
