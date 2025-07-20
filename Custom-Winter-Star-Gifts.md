@@ -46,14 +46,19 @@ There are three ways to access the mod's configuration:
 
 For users who prefer direct input or already know item IDs, you can manually enter comma-separated item IDs in the GMCM.
 
-Format: ID (for quantity 1) or ID:quantity (e.g., `472:10` for 10 Parsnip Seeds).
+**Format:** 
+- `(O)ID` or `ID` for quantity 1 (e.g., `(O)72` or `72` for Diamond)
+- `(O)ID:quantity` or `ID:quantity` for specific quantities (e.g., `(O)472:10` or `472:10` for 10 Parsnip Seeds)
 
-Example Items: Prismatic Shard (74), Diamond (72), Cheese (424), Truffle Oil (432), Ancient Fruit (454), Starfruit (268).
+**Example Items:** Prismatic Shard `(O)74`, Diamond `(O)72`, Cheese `(O)424`, Truffle Oil `(O)432`, Ancient Fruit `(O)454`, Starfruit `(O)268`
+
+*Note: Both the new string format `(O)123` and legacy numeric format `123` are supported for backwards compatibility.*
 
 ### Console Commands
 
-| Commands               | Description                                                  |
-| ---------------------- | ------------------------------------------------------------ |
-| `configure_gifts`      | Opens the visual gift configuration menu.                    |
-| `default_winter_gifts` | Resets all liked and loved gift configurations to their default values. |
-| `test_winter_star`     | Immediately distributes Winter Star gifts based on your current configuration (for testing purposes). |
+| Commands       | Description                          |
+| -------------- | ------------------------------------ |
+| `cwsg menu`    | Open visual gift configuration menu  |
+| `cwsg keybind` | Configure keybind for opening menu   |
+| `cwsg reset`   | Reset gift configuration to defaults |
+| `cwsg test`    | Test Winter Star gift distribution   |
