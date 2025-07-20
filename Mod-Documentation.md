@@ -12,9 +12,10 @@ Makes the decorative wood barrels from around town craftable and placeable anywh
 
 ## Installation
 1. Install SMAPI
-1. Download this mod
-1. Unzip the mod folder into your Stardew Valley/Mods folder
-1. Run the game using SMAPI
+2. Install Content Patcher
+3. Download this mod
+4. Unzip the mod folder into your Stardew Valley/Mods folder
+5. ### ### Run the game using SMAPI
 
 ## Recommended Mods
 * [DaisyNiko's Earthy Recolour](https://www.nexusmods.com/stardewvalley/mods/5255)
