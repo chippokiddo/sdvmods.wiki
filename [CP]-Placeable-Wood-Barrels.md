@@ -1,12 +1,10 @@
 Makes the decorative wood barrels from around town craftable and placeable anywhere.
 
-## Includes
-* A vanilla version
-* DaisyNiko’s Earthy Recolour version
-
 ## Features
 * Craftable through the crafting menu
 * Decorative only (no storage function)
+* A vanilla version
+* DaisyNiko’s Earthy Recolour version
 
 ## Installation
 1. Install [SMAPI](https://smapi.io)
