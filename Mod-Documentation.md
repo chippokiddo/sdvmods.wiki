@@ -11,8 +11,8 @@ Makes the decorative wood barrels from around town craftable and placeable anywh
 * Decorative only (no storage function)
 
 ## Installation
-1. Install SMAPI
-2. Install Content Patcher
+1. Install [SMAPI](https://smapi.io)
+2. Install [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
 3. Download this mod
 4. Unzip the mod folder into your Stardew Valley/Mods folder
 5. ### ### Run the game using SMAPI
