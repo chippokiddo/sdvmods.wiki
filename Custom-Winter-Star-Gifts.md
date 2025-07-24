@@ -30,7 +30,7 @@ There are three ways to access the mod's configuration:
 
 3. Via SMAPI Console Commands:
 
-   Open the SMAPI console (usually by pressing the `~` or `F1` key). Type `configure_gifts` and press `Enter` to open the visual configuration menu.
+   Open the SMAPI console (usually by pressing the `~` or `F1` key). Type `cwsg menu` and press `Enter` to open the visual configuration menu.
 
 ### Visual Gift Configuration Menu
 
